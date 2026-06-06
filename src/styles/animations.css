@@ -1,0 +1,77 @@
+@keyframes star-drift-one {
+  to { transform: translate3d(0, -28px, 0); }
+}
+
+@keyframes star-drift-two {
+  to { transform: translate3d(18px, -42px, 0) scale(0.7); }
+}
+
+@keyframes star-drift-three {
+  to { transform: translate3d(-14px, -56px, 0) scale(1.35); }
+}
+
+@keyframes nebula-drift {
+  0% { transform: translate3d(0, 0, 0) scale(1.0); }
+  50% { transform: translate3d(2%, -3%, 0) scale(1.08); }
+  100% { transform: translate3d(0, 0, 0) scale(1.0); }
+}
+
+@keyframes bar-scan {
+  0% { top: 0; opacity: 0; }
+  5% { opacity: 1; }
+  95% { opacity: 1; }
+  100% { top: 100%; opacity: 0; }
+}
+
+@keyframes boot-scan {
+  0% { top: 0; }
+  100% { top: 100%; }
+}
+
+@keyframes glitch-pulse {
+  0% { transform: translate(1px, -1px) skew(1deg); filter: contrast(1.2); }
+  50% { transform: translate(-1px, 2px) skew(-1deg); }
+  100% { transform: translate(0, 0); }
+}
+
+@keyframes typewriter-blink {
+  50% { border-color: transparent; }
+}
+
+@keyframes nova-spin {
+  to { transform: translate(-50%, -50%) rotate(360deg); }
+}
+
+@keyframes nova-pulse {
+  50% { opacity: 0.72; transform: translate(-50%, -50%) scale(1.12); }
+}
+
+@keyframes insight-in {
+  from { opacity: 0; transform: translate3d(24px, 0, 0); }
+  to { opacity: 1; transform: translate3d(0, 0, 0); }
+}
+
+.stars-one {
+  animation: star-drift-one 24s linear infinite alternate;
+}
+
+.stars-two {
+  animation: star-drift-two 36s linear infinite alternate;
+}
+
+.stars-three {
+  animation: star-drift-three 48s linear infinite alternate;
+}
+
+.nova-ring-outer {
+  animation: nova-spin 8s linear infinite;
+}
+
+.nova-ring-inner,
+.nova-core {
+  animation: nova-pulse 2s ease-in-out infinite alternate;
+}
+
+.nova-insight {
+  animation: insight-in 400ms cubic-bezier(0.16, 1, 0.3, 1) both;
+}
